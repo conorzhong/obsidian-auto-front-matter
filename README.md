@@ -1,3 +1,5 @@
+
+
 # Obsidian Auto Front Matter
 
 自动化 Obsidian Markdown 的 Front Matter
@@ -33,7 +35,7 @@ Automating Front Matter for Obsidian Markdown
 ## V2
 
 1. The "modify while saving" function has been cancelled. It is recommended to use it in combination with Commander's macro commands + shortcut keys, for example:
-   1. Add a new macro command in Commander, the name can be "Save File + Auto Front Matter"
+   1. Add a new macro command in Commander, the name can be "Save File + Auto Front Matter", which includes running the "Update current front matter" command
    1. Open shortcut key configuration
    1. Cancel the default shortcut key for saving files
    1. Added shortcut key for macro command "Save File + Auto Front Matter"
